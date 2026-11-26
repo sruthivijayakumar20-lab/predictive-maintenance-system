@@ -1,0 +1,53 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CatBoost generated files
+catboost_info/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime data
+data/
+logs/
+*.log
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets / credentials
+*.pem
+*.key
+credentials.json
+
+# Project datasets
+*.csv

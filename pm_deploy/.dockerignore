@@ -1,0 +1,9 @@
+data/
+.git/
+__pycache__/
+tests/
+*.md
+!README.md
+mlflow.db
+mlartifacts/
+.env

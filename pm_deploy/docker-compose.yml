@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      PM_API_KEY: ${PM_API_KEY:-}          # set in .env to require the x-api-key header
+      MODEL_VERSION: ${MODEL_VERSION:-v1}
+    volumes: ["./data:/data"]
+    restart: unless-stopped
+    mem_limit: 700m
+  monitor:                                  # one-shot job, run by cron:  docker compose run --rm monitor
+    build: .
+    command: ["python", "monitor.py"]
+    volumes: ["./data:/data"]
+    profiles: ["tools"]

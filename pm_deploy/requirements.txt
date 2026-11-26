@@ -1,0 +1,11 @@
+# versions pinned to what the bundle was trained/pickled with (scikit-learn MUST be 1.7.2: 1.8 cannot run this pickle)
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+catboost==1.2.10
+joblib==1.5.3

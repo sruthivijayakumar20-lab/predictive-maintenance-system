@@ -1,0 +1,2 @@
+# git-lfs or DVC recommended for the model bundle and data
+*.joblib filter=lfs diff=lfs merge=lfs -text
